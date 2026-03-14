@@ -1,0 +1,1 @@
+# gym-equipment-rental-registry
